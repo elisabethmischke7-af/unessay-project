@@ -1,6 +1,6 @@
 # Unessay Script
 
-An original monoline signature-style script: tall, narrow, slanted about 24°,
+An original monoline signature-style script: tall, narrow, slanted about 19°,
 with looped ascenders and descenders and joining lowercase.
 
 - `UnessayScript-Regular.otf`: for installing on Mac/Windows (Word, Canva, etc.)
